@@ -1,0 +1,176 @@
+:root {
+    --pink: #FFC0CB;
+    --blue: #B9E9FF;
+    --chocolate: #6D4C41;
+    --cream: #FFF9F0;
+    --berry: #FF85A2;
+    --hot-pink: #FF69B4;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(180deg, var(--pink) 0%, var(--blue) 100%);
+    color: var(--chocolate);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    overflow-x: hidden;
+    min-height: 140vh; 
+    transition: background 1s ease;
+}
+
+
+
+.sparkle {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background: var(--hot-pink);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 999;
+    box-shadow: 0 0 10px var(--berry);
+    animation: fadeOut 0.8s forwards;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(0.5); }
+}
+
+.main-wrapper {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero {
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cute-text {
+    font-size: clamp(3rem, 10vw, 5rem);
+    color: white;
+    text-shadow: 4px 4px 0px var(--berry);
+    margin: 0;
+}
+
+.interactive-section {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.mug-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.mug-container {
+    width: 160px;
+    height: 140px;
+    background: var(--cream);
+    border: 8px solid var(--blue);
+    border-radius: 20px 20px 70px 70px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hot-cocoa {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 15%;
+    background: var(--chocolate);
+    transition: height 0.8s ease;
+}
+
+.meter-bar {
+    width: 280px;
+    height: 25px;
+    background: white;
+    border-radius: 20px;
+    border: 4px solid var(--blue);
+    overflow: hidden;
+}
+
+.meter-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--berry), var(--pink));
+    transition: width 0.5s ease;
+}
+
+#sugarBtn {
+    margin-top: 20px;
+    background: var(--berry);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #D16A82;
+}
+
+.reveal-message {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.8s;
+}
+
+.reveal-message.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#cursorStrawberry {
+    position: fixed;
+    top: 0;
+    left: 0;
+    font-size: 2.8rem;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+#waterfallCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.drip-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    pointer-events: none;
+}
+
+.mug-glow {
+    box-shadow: 0 0 30px 10px var(--hot-pink), 0 10px 20px rgba(0,0,0,0.1);
+    border-color: var(--berry) !important; /* Optional: makes the border pink too */
+    transition: all 0.8s ease; /* Makes the glow fade in smoothly */
+}

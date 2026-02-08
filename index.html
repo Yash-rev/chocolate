@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Strawberry Chocolate Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bgMusic" loop>
+    <source src="BGM Yummy Flavor _ Cute  Sweet  Happy Background Music.mp3" type="audio/mpeg">
+</audio>
+<button id="muteBtn" style="position: fixed; bottom: 20px; right: 20px; z-index: 1001; background: none; border: none; cursor: pointer; font-size: 2rem;">🔊</button>
+
+    <div class="drip-container">
+        <svg id="dripSvg" viewBox="0 0 1440 600" preserveAspectRatio="none">
+            <path id="dripPathShadow" fill="#5D3E35" opacity="0.2"></path>
+            <path id="dripPath" fill="#6D4C41"></path>
+        </svg>
+    </div>
+
+    <canvas id="waterfallCanvas"></canvas>
+    
+    <div id="sparkle-container"></div>
+    <div id="cursorStrawberry">🍓</div>
+
+    <div class="main-wrapper">
+        <section class="hero">
+            <h1 class="cute-text">Sweetest Day</h1>
+            <p>A little sugar makes everything better!</p>
+        </section>
+
+        <div class="interactive-section">
+            <div class="mug-wrapper">
+                <div class="steam-box">
+                    <span class="cloud"></span>
+                    <span class="cloud"></span>
+                    <span class="cloud"></span>
+                </div>
+                <div class="mug-container" id="mug">
+                    <div class="hot-cocoa" id="liquid"></div>
+                    <div id="marshmallowContainer"></div>
+                </div>
+            </div>
+
+            <div class="meter-ui">
+                <div class="meter-bar">
+                    <div class="meter-fill" id="meterFill"></div>
+                </div>
+                <button id="sugarBtn">Sprinkle Kindness ✨</button>
+            </div>
+
+            <div class="reveal-message" id="sweetMessage">
+                <h2>You're berry special, Arjoo! 🍓</h2>
+                <p>Happy Chocolate Day, Cutie!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
